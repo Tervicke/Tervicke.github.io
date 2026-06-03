@@ -1,5 +1,5 @@
-Hi, I’m Amey Patil, a CS student from India. I like building stuff, exploring tech, and learning by doing. I’ve worked on a range of projects Most of projects are targetted towards getting a better understanding of a system from compilers to web apps. Outside code I enjoy chess , Watching football and Gym.<br>
-If you Think We have similar Interests hit me up , I enjoy talking to people over the Internet, you can ping me on twitter or text me on linkedin or mail me(fastest ), I would be hella interested in Listening to your newest project
+Hi, I’m Amey Patil, a CS student from India. I like building stuff, exploring tech, and learning by doing. I’ve worked on a range of projects Most of projects are targetted towards getting a better understanding of a system from compilers to web apps. Outside code I enjoy chess, Watching football and Gym.<br>
+If you Think We have similar Interests hit me up , I enjoy talking to people over the Internet, you can ping me on twitter or text me on linkedin or mail me(fastest ), I would be hella interested in Listening about your newest project
 
 ## Projects
 
