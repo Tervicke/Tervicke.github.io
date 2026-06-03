@@ -1,4 +1,4 @@
-Hi, I’m Amey Patil, a CS student from India. I like building stuff, exploring tech, and learning by doing. I’ve worked on a range of projects Most of projects are targetted towards getting a better understanding of a system from compilers to web apps. Outside code I enjoy chess , Watching football and Gym.
+Hi, I’m Amey Patil, a CS student from India. I like building stuff, exploring tech, and learning by doing. I’ve worked on a range of projects Most of projects are targetted towards getting a better understanding of a system from compilers to web apps. Outside code I enjoy chess , Watching football and Gym.<br>
 If you Think We have similar Interests hit me up , I enjoy talking to people over the Internet, you can ping me on twitter or text me on linkedin or mail me(fastest ), I would be hella interested in Listening to your newest project
 
 ## Projects
@@ -19,7 +19,6 @@ If you Think We have similar Interests hit me up , I enjoy talking to people ove
 
 [GitHub](https://github.com/tervicke) · [Twitter](https://twitter.com/tervicke) · [Linkedin](https://www.linkedin.com/in/amey-patil-1b43a3311/) · [Mail](mailto:ameywpatil@gmail.com)
 
-<br>
 <br>
 > "Study hard what interests you the most in the most undisciplined, irreverent, and original manner possible."  
 > — Richard Feynman
