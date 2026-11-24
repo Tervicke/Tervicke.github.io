@@ -4,12 +4,12 @@ If you Think We have similar Interests hit me up , I enjoy talking to people ove
 ## Projects
 
 - [MapReduce](https://github.com/Tervicke/MapReduce) - Implementation of Google's MapReduce Paper to understand Distributed systems , fault tolerance and partial failure , Written in Golang
-- [Porygon](https://github.com/Tervicke/porygon) - A recursive DNS resolver made to learn about the dns protocol and dns servers written in golang
-- [Orionbid](https://github.com/Tervicke/devcraft-orion) - A real-time auction engine built with Go, Kafka, WebSockets, and MySQL. Initially made for a 48 hour hackathon
-- [draww](https://github.com/tervicke/draww) - A skribble io clone written in react and golang
-- [Quark](https://github.com/tervicke/quarkCompiler) – A statically typed programming language targeting the JVM.
-- [Tolstoy](https://github.com/tervicke/tolstoy) – A pub-sub messaging system built with Golang.
-- [CET College Search](https://github.com/tervicke/CET_college_search) – A web app to filter CET colleges by district, course, and seat type.
+- [Porygon](https://github.com/Tervicke/porygon) - recursive DNS resolver made to learn about the dns protocol and dns servers written in golang
+- [Orionbid](https://github.com/Tervicke/devcraft-orion) - real-time auction engine built with Go, Kafka, WebSockets, and MySQL. Initially made for a 48 hour hackathon
+- [draww](https://github.com/tervicke/draww) - skribble io clone written in react and golang
+- [Quark](https://github.com/tervicke/quarkCompiler) – statically typed programming language targeting the JVM.
+- [Tolstoy](https://github.com/tervicke/tolstoy) – pub-sub messaging system built with Golang.
+- [CET College Search](https://github.com/tervicke/CET_college_search) – web app to filter CET colleges by district, course, and seat type.
 
 ## Blogs
 
