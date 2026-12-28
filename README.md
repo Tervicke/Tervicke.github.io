@@ -13,10 +13,10 @@ If you Think We have similar Interests hit me up , I enjoy talking to people ove
 
 ## Blogs
 
-- [Exploring Function Overloading in Python with Decorators ](blogs/python_overloading.md)
-- [Tolstoy: A Lightweight Pub/Sub Messaging System](blogs/tolstoy_a_lightweight_pubsub_messaging_system.md)
-- [Implementing Vector in C](blogs/implementing_vectors_in_c.md)
-- [Reverse Engineering and Modifying an Android Game](blogs/reverse_engineering_an_android_game.md)
+- Jul 30, 2025 — [Exploring Function Overloading in Python with Decorators](blogs/python_overloading.md)
+- May 18, 2025 — [Tolstoy: A Lightweight Pub/Sub Messaging System](blogs/tolstoy_a_lightweight_pubsub_messaging_system.md)
+- Nov 15, 2024 — [Implementing Vector in C](blogs/implementing_vectors_in_c.md)
+- Sep 4, 2024 — [Reverse Engineering and Modifying an Android Game](blogs/reverse_engineering_an_android_game.md)
 
 ## Get in Touch
 
